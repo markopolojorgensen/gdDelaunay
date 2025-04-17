@@ -1,4 +1,4 @@
-[gd_scene load_steps=2 format=3 uid="uid://qrnsapvpvss6"]
+[gd_scene format=3 uid="uid://qrnsapvpvss6"]
 
 [sub_resource type="GDScript" id="1"]
 script/source = "extends Node2D
@@ -89,10 +89,10 @@ func show_neighbour(edge: Delaunay.VoronoiEdge):
 	add_child(line)
 "
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=487553438]
 
-[node name="Generator" type="Node2D" parent="."]
+[node name="Generator" type="Node2D" parent="." unique_id=649324906]
 position = Vector2(0, 1)
 script = SubResource("1")
 
-[node name="Polygon2D" type="Polygon2D" parent="Generator"]
+[node name="Polygon2D" type="Polygon2D" parent="Generator" unique_id=1449971259]
